@@ -1,0 +1,234 @@
+/* 🌌 ESTILO GLOBAL */
+body {
+  background: radial-gradient(circle at top, #000010, #000);
+  font-family: 'Poppins', sans-serif;
+  color: #e0f7ff;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🔹 ENCABEZADOS GENERALES */
+
+h1 ,h2,h3, h5 {
+  text-align: center;
+  background: linear-gradient(90deg, #345074, #284976);
+  color: rgb(0, 0, 0);
+  padding: 25px;
+  font-size: 2.5em;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+h2.section-title {
+  font-size: 2em;
+  margin-top: 50px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* 🎠 CARRUSEL PEQUEÑO Y CENTRADO */
+#carouselExample {
+  width: 80%;
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.4);
+}
+
+.carousel-inner img {
+  height: 800px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* 🌎 SECCIÓN DESTINOS */
+.container {
+  margin-top: 40px;
+}
+
+/* 🗺️ TARJETAS DE DESTINO */
+.row.row-cols-1.row-cols-md-2.g-4 {
+  justify-content: center;
+}
+
+.card {
+  background: rgba(0, 30, 60, 0.5);
+  color: #cce7ff;
+  border: 1.5px solid #007bff;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.15);
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00bfff;
+}
+
+.card-img-top {
+  border-radius: 15px 15px 0 0;
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: #00bfff;
+  font-weight: bold;
+  text-shadow: 0 0 10px #007bff;
+}
+
+.card-text, .card ul {
+  font-size: 0.95em;
+}
+
+/* 📋 FORMULARIOS */
+form {
+  background: rgba(0, 30, 60, 0.4);
+  border: 2px solid #007bff;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.15);
+}
+
+label {
+  font-weight: 500;
+  color: #9fdfff;
+}
+
+.form-control, .form-select {
+  background: rgba(0, 20, 40, 0.8);
+  border: 1px solid #00bfff;
+  color: #e0f7ff;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #00ffff;
+  box-shadow: 0 0 10px #00bfff;
+  background: rgba(0, 30, 60, 0.9);
+  color: #fff;
+}
+
+/* 🧾 BOTONES */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 1em;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #007bff, #00c3ff);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #00aaff, #00e0ff);
+  box-shadow: 0 0 15px #00bfff;
+  transform: scale(1.05);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #005f4e, #00b894);
+}
+
+.btn-success:hover {
+  background: linear-gradient(90deg, #00c9a7, #00e6b8);
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffa6;
+}
+
+.btn-secondary {
+  background: linear-gradient(90deg, #444, #666);
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(90deg, #666, #888);
+  box-shadow: 0 0 10px #999;
+}
+
+/* 📊 TABLAS */
+.table {
+  margin-top: 40px;
+  background: rgba(0, 20, 40, 0.7);
+  border-radius: 10px;
+  overflow: hidden;
+  color: #e0f7ff;
+}
+
+.table th {
+  background: linear-gradient(90deg, #003366, #0059b3);
+  color: #fff;
+}
+
+.table td {
+  background: rgba(0, 30, 60, 0.5);
+}
+
+.table tr:hover td {
+  background: rgba(0, 191, 255, 0.15);
+}
+
+/* 🧾 BOTONES DE ACCIÓN EN TABLA */
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 0.9em;
+}
+
+/* 📈 GRÁFICAS */
+canvas {
+  background: rgba(0, 30, 60, 0.4);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.15);
+  margin: 20px;
+  max-width: 400px;
+  max-height: 300px;
+}
+
+.container canvas {
+  display: inline-block;
+}
+
+/* 🎫 TICKET DE VIAJE */
+.ticket {
+  background: rgba(0, 20, 40, 0.9);
+  border: 2px solid #007bff;
+  border-radius: 15px;
+  padding: 25px;
+  color: #e0f7ff;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.2);
+}
+
+.ticket hr {
+  border-color: rgba(0, 191, 255, 0.4);
+}
+
+/* 🦋 FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 30, 60, 0.8);
+  color: #9fdfff;
+  font-size: 0.9em;
+  margin-top: 40px;
+  border-top: 1px solid #007bff;
+}
+
+/* 💫 SCROLLBAR PERSONALIZADO */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
